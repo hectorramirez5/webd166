@@ -1,0 +1,43 @@
+Chapter 13 Final Project — YOUR NAME: Hector Ramirez
+GitHub Repository URL: __________________
+
+Database — What did you import and test? 
+
+A: I imported and tested the "webd166_final_quotes.sql" file using phpMyAdmin.
+
+Variables — Where did you assign and display your name?
+
+A: I assigned and displayed my name at the top of the index page as a cookie.
+
+Code comments — What did you change and comment on?
+
+A: I changed the footer to a php file because the code would not run as an html file.
+
+Strings — How did you handle BADWORD in both files?
+
+A: By using the preg_replace() function and delimiters.
+
+Control structures — How does the Login/Logout link change?
+
+A: The link changes when it comes to what type of navigation is shown. This is accomplished through using an if/else statement and having a function display the different navigation buttons with echo.
+
+Arrays — How did you build and display $results?
+
+A: By using a foreach loop that uses the echo statement to display the values that are assigned to $results alongside escape_html to display the appropriate values.
+
+Cookies and sessions — How did you test each?
+
+A: By opening the developer tools and going to the storage tab. Through here 
+we're able to see the information for name, value, domain, etc under the cookies and session options.
+
+Functions — How did you display the current year?
+
+A: I displayed the current year by using the date function.
+
+Testing — Which features worked? What did you fix?
+
+A: The Home, Random Quote and Random Favorite all worked. What didn't worked was the login, edit and delete functionality. I had to fix it by updating the file path since it still had the footer file as an HTML file and not PHP.
+
+What I learned:
+
+A: I learned how and when to use delimiters and how to check the information that is relevant within the browser developer tools.
